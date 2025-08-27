@@ -1,0 +1,18 @@
+.customCard{
+    /* margin: 0 auto; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 6px;
+    /* border: 2px solid red; */
+    width: 300px;
+}
+@media only screen and (max-width:471px){
+    .customCard{
+        width: 90% !important;
+        margin: 0 auto;
+        margin-top: 100px;
+        margin-bottom: 0;
+        display: flex;
+        align-items: center;
+    }
+}

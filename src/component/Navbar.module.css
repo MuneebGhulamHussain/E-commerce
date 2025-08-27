@@ -1,0 +1,43 @@
+
+.customStyle{
+    
+    background-color: gold !important;
+    /* border: 1px solid black; */
+}
+.linkCustom{
+    display: flex;
+    gap: 50px;
+}
+@media only screen and (max-width:767px){
+    .linkCustom{
+         display: flex;
+         gap: 0px !important;
+    }
+    .customStyle{
+    
+    background-color: gold !important;
+    /* width: 100%; */
+    /* border: 1px solid black; */
+}
+   .secondMainP{
+        /* border: 1px solid black; */
+        /* padding-left: 30px;
+        padding-right: 30px; */
+        /* width: 100% !important; */
+    }
+
+
+
+}
+@media only screen and (max-width:678px){
+     .secondMainP{
+        /* border: 1px solid black; */
+        width: 88%;
+    }
+
+
+}
+.logo{
+    font-weight: bold;
+    font-size: 1.5em;
+}
